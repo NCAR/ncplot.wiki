@@ -1,7 +1,7 @@
 ### Prerequisits ###
  * XCode, from Mac App Store.
  * [XQuartz](http://www.xquartz.org/).
- * OpenMotif, http://www.ist-inc.com/downloads/motif_download.html
+ * OpenMotif, http://www.ist-inc.com/motif/download/openmotif_download.html
  * netCDF (C and C++)
  * libpng if you want "Save PNG" to work.  See Makefile to toggle on/off.
 
