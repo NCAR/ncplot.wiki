@@ -19,7 +19,7 @@ This file is also included in the distribution.
  * GMT 5 has a different command structure, and ncplot currently does not work with it.
 
 ### Known Issues ###
- * Fedora Core 5 : setenv XKEYSYMDB /usr/share/X11/XKeysymDB
+ * Fedora Core 5 : setenv XKEYSYMDB /usr/share/X11/XKeysymDB : I am not seeing the need for this on RHEL 6 or 7.
  * If the menu and button text shows up as squares, then some fonts are missing. '**yum install "xorg-x11-fonts*"**' should solve the problem. We have noticed this on Fedora 9 and up, and RHEL 6.
  * Time gaps in the netCDF file. Time gaps should be filled with _FillValue or missing_value. ncplot uses the TimeInterval global attribute to determine how many records are in the file.
  * Invalid data files may cause a core dump.
