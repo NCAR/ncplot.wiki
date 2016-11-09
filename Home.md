@@ -7,7 +7,7 @@ This file is also included in the distribution.
 ### Environment ###
 **ncplot** is written in C, requiring X11/R6 and Motif 1.2 (or later), and the **netCDF** library 3.0 or later. Specifically it is developed and maintained on Redhat Enterprise Linux 6, using the GNU compiler (gcc 3.4).
 
-**ncplot** builds and runs on any Unix/Linux operating system, including Mac OS X.
+**ncplot** builds and runs on any Unix/Linux operating system, including Mac OS X (See the Makefile for MacOSX direcctions).
 
 **ncplot** uses, though it is not required, a shell environment variable called **DATA_DIR** as the default directory to locate data files.
 
