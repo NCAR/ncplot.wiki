@@ -15,8 +15,7 @@ This file is also included in the distribution.
  * ncplot uses the [Generic Mapping Tools](http://gmt.soest.hawaii.edu/) (GMT) from The University of Hawa'ii.
  * Makes use of the GMT **pscoast**(1) command.
  * For GMT installation from source the **GMTHOME** environment variable must be defined for **ncplot** to engage mapping. The **pscoast** command must be in your **$GMTHOME/bin**, and the coast libraries **$GMTHOME/lib/binned_*.cdf** (~75Mb) must be installed.
- * For GMT installation via Redhat RPMs the **GMT_SHAREDIR** environment variable must be defined (/usr/share/GMT most likely). 
- * GMT 5 has a different command structure, and ncplot currently does not work with it.
+ * For GMT packages exist for Ubuntu/Debian, RHEL/CentOs, MacOSX, and Windows.  Please visit http://gmt.soest.hawaii.edu/projects/gmt/wiki/Installing
 
 ### Known Issues ###
  * Fedora Core 5 : setenv XKEYSYMDB /usr/share/X11/XKeysymDB : I am not seeing the need for this on RHEL 6 or 7.
