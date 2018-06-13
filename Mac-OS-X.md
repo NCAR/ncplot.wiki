@@ -12,6 +12,7 @@ Using [Homebrew](http://brew.sh/) instead of MacPorts now.
 > brew install openmotif  
 > brew install netcdf
 > brew install gmt
+> brew install gsl
 
 Probably some brew install stuff that I have forgotten.  Start building and you will find out.
 
